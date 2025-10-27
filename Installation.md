@@ -1,4 +1,4 @@
-## Installation from Moodle plugins database
+## Installation from Moodle™ plugins database
 
 1. Install Programs plugin from https://moodle.org/plugins/tool_muprog
 2. Install required plugins:
