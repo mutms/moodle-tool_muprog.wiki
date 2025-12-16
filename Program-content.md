@@ -25,10 +25,10 @@ Completion of a set can follow one of the following criteria:
 
 ### Training items
 
-Note that _Training points_ are a separate concept from _Program item points_.
+Note that _Training credits_ are a separate concept from _Program item points_.
 
-To use training items in programs you need to install [Training points](https://github.com/mutms/moodle-tool_mutrain) plugin.
+To use credits as items in programs you need to install [Training credits](https://github.com/mutms/moodle-tool_mutrain) plugin.
 
-Training items are designed for scenarios where users are **_already enrolled_** in a large number of optional courses, or when self-enrolment is enabled in optional courses. The training framework enables you to define the total number of training points required for users to complete a specific program item.
+Training items are designed for scenarios where users are **_already enrolled_** in a large number of optional courses, or when self-enrolment is enabled in optional courses. The training framework enables you to define the total number of training credits required for users to complete a specific program item.
 
-One key advantage of using training points is that users are not automatically enrolled in courses. This is especially valuable when managing a large catalog of optional courses, allowing users to choose their own learning path based on personal interests or program requirements.
+One key advantage of using training credits is that users are not automatically enrolled in courses. This is especially valuable when managing a large catalog of optional courses, allowing users to choose their own learning path based on personal interests or program requirements.
