@@ -4,7 +4,7 @@
 
 ## Key features
 
-- **Hierarchical program content:** Programs allow administrators to design learning pathways by creating a hierarchy of courses and course sets. Flexible sequencing rules enable structured progression through content, ensuring that students advance in a logical and pedagogically sound order. Programs support prerequisites, parallel course sets, and completion criteria to match varied training needs.
+- **Hierarchical program content:** Programs allow administrators to design learning pathways by creating a hierarchy of courses, credit frameworks, offline activities and nested sets. Flexible sequencing rules enable structured progression through content, ensuring that students advance in a logical and pedagogically sound order. Programs support prerequisites, parallel course sets, and completion criteria to match varied training needs.
 
 - **Program catalogue:** The integrated Program Catalogue provides an intuitive interface where students can explore available programs and view associated courses. This feature simplifies the discovery of learning opportunities and helps students identify programs that align with their academic or professional objectives.
 
@@ -15,6 +15,8 @@
 - **Efficient course enrolment automation:** Programs automate the process of enrolling students into courses within a program. This reduces administrative workload and ensures that students are enrolled in the correct courses at the right times based on the program's sequencing rules and schedules.
 
 - **My Programs dashboard block:** The "My Programs" dashboard block offers students a centralized view of their enrolled programs, completed courses, and overall progress. This user-friendly feature helps students stay organized and motivated throughout their learning journey.
+  
+- **My programs overview page:++ Page similar to "My courses" page; it offers card, list and details view on a dedicated page accessible directly from the main menu.
 
 - **Training value custom course field:** Programs include a customizable "Training Value" field, allowing administrators to assign and display metadata related to the value or significance of individual courses within a program. It highlights the importance of specific courses or helps students prioritize their efforts.
 
